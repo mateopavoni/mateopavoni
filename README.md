@@ -4,7 +4,9 @@
 I am a **Full Stack Developer** with a practical mindset and a passion for building scalable solutions that solve real-world problems. I specialize in modern web ecosystems and business automation, focusing on creating efficient and maintainable products.
 
 - **Currently:** Junior Full Stack Developer at **AR IT Services**.
-- **Education:** Studying **Information Systems Engineering** at UTN-FRC and **Software Development** at Inst. Brochero (100% Merit-based Scholarship). Full Stack Developer Career at **Coderhouse**
+- **Education:** Graduated in **Software Development** (Higher Technician) at Inst. Superior Cura Gabriel Brochero (100% merit-based scholarship) and completed the Full Stack Development Program at **Coderhouse**. Studying **Information Systems Engineering** at UTN-FRC.
+- **Next:** Bachelor's Degree in **Artificial Intelligence** at Universidad Blas Pascal, starting 2027.
+
 ---
 
 ### Technical Stack
