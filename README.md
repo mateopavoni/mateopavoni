@@ -20,7 +20,7 @@ I am a **Full Stack Developer** with a practical mindset and a passion for build
 
 ---
 
-### Final Project: Vicaría Hogar Misericordia
+### Featured Project: Vicaría Hogar Misericordia
 **Management system for a day center run by a social organization in Córdoba.** Final project of my software development degree, built by a team of five. My role: development and QA.
 - **The Stack:** .NET 9, C#, ASP.NET Core, Entity Framework Core, SQL Server, Angular, TypeScript, Docker, GitHub Actions.
 - **The Solution:** Replaces paper records with person files, a timeline of observations, attendance, medication, a shared calendar and role-based access, with an audit log of every relevant change.
