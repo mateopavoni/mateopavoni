@@ -1,7 +1,7 @@
 # Hi there, I'm Mateo Pavoni!
 
 ### About Me
-I am a **Full Stack Developer** with a practical mindset and a passion for building scalable solutions that solve real-world problems. I specialize in modern web ecosystems and business automation, focusing on creating efficient and maintainable products.
+I am a **Full Stack Developer** with a practical mindset and a passion for building scalable solutions that solve real-world problems. I work mainly with **React, .NET (C#) and TypeScript**, build my own projects in **Java (Spring Boot)**, and I'm increasingly focused on **AI built into products**.
 
 - **Currently:** Junior Full Stack Developer at **AR IT Services**.
 - **Education:** Graduated in **Software Development** (Higher Technician) at Inst. Superior Cura Gabriel Brochero (100% merit-based scholarship) and completed the Full Stack Development Program at **Coderhouse**. Studying **Information Systems Engineering** at UTN-FRC.
@@ -12,13 +12,19 @@ I am a **Full Stack Developer** with a practical mindset and a passion for build
 ### Technical Stack
 | Category | Tools & Technologies |
 | :--- | :--- |
-| **Frontend** | Next.js, React, TypeScript, SvelteKit, Tailwind CSS, Sass, Bootstrap 5 |
-| **Backend & DB** | Node.js, Python (FastAPI), Go, .NET Core, PHP, Supabase (PostgreSQL), SQL Server, MySQL, MongoDB, Redis |
+| **Frontend** | React, TypeScript, Next.js, Angular, SvelteKit, React Native (Expo), Tailwind CSS, Sass, Bootstrap 5 |
+| **Backend & DB** | .NET (C#), Java (Spring Boot), Node.js, Python (FastAPI), Go, Elixir (Phoenix), PHP, SQL Server, PostgreSQL, MySQL, MongoDB, Redis |
 | **Infrastructure** | Docker, Dokku, Coolify, VPS Management, Cloudflare, Linux |
-| **Automation & AI** | n8n (Self-hosted), WhatsApp/Meta API, Claude Code (MCP/Hooks), Google Cloud APIs |
-| **Quality & QA** | Playwright (E2E Testing), Lighthouse (Performance/SEO) |
+| **Automation & AI** | n8n (Self-hosted), WhatsApp/Meta API, Claude Code (agents, subagents, skills, MCP, hooks), Gemini API, Google Cloud APIs |
+| **Quality & QA** | xUnit, Testcontainers, Playwright (E2E Testing), Lighthouse (Performance/SEO) |
 
 ---
+
+### Final Project: Vicaría Hogar Misericordia
+**Management system for a day center run by a social organization in Córdoba.** Final project of my software development degree, built by a team of five. My role: development and QA.
+- **The Stack:** .NET 9, C#, ASP.NET Core, Entity Framework Core, SQL Server, Angular, TypeScript, Docker, GitHub Actions.
+- **The Solution:** Replaces paper records with person files, a timeline of observations, attendance, medication, a shared calendar and role-based access, with an audit log of every relevant change.
+- **Extras:** Unit and integration tests with xUnit and Testcontainers against a real SQL Server, Vitest on the frontend and Playwright for UI flows. [See the repo](https://github.com/mateopavoni/vicaria-hogar-misericordia).
 
 ### Featured Project: ChronoFlow
 **Event-driven workflow engine on directed acyclic graphs (DAGs).**
@@ -34,15 +40,15 @@ I am a **Full Stack Developer** with a practical mindset and a passion for build
 
 ### Featured Project: ClubCore
 **REST API for membership management at a health/sports club.**
-- **The Stack:** Java 21, Spring Boot 3.3, MySQL 8, Flyway, MapStruct, Resilience4j, Bucket4j, Docker, GitHub Actions.
+- **The Stack:** Java 21, Spring Boot 3.5, MySQL 8, Flyway, MapStruct, Resilience4j, Bucket4j, Docker, GitHub Actions.
 - **The Solution:** On-demand membership state engine (no caching). Real concurrency control: an initial @Transactional + SELECT FOR UPDATE attempt failed under load (commit happens after method return) — fixed with a per-client JVM lock + TransactionTemplate, verified with a 10-parallel-request test against a quota of 1.
-- **Extras:** 27 tests (H2 for unit/controller, Testcontainers for integration), retry + circuit breaker on outgoing webhooks, rate limiting, and plan-catalog caching. CI/CD with GitHub Actions.
+- **Extras:** 53 tests (unit, plus integration with Testcontainers), retry + circuit breaker on outgoing webhooks, rate limiting, and plan-catalog caching. CI/CD with GitHub Actions.
 
 ### Featured Project: Chaos Playground
 **Chaos Engineering playground with real OTP processes, not simulations.**
 - **The Stack:** Elixir, Phoenix LiveView, PostgreSQL, Tailwind, Docker.
 - **The Solution:** Every infrastructure node on the canvas (load balancer, API, DB, cache, queue) is a real GenServer under a DynamicSupervisor — "killing" a node runs an actual `Process.exit(pid, :kill)`. Deliberate `:temporary` restart strategy to show real "let it crash" behavior, no auto-heal masking the failure.
-- **Extras:** Live metrics dashboard (RPS, p99, error rate), automatic Chaos Monkey, and a centralized traffic simulator generating concurrent load. 101 tests running in CI/CD on every push to main.
+- **Extras:** Live metrics dashboard (RPS, p99, error rate), automatic Chaos Monkey, and a centralized traffic simulator generating concurrent load. 117 tests running in CI/CD on every push to main.
 
 ### Featured Project: CodeSync
 **Collaborative IDE for learning to code, with sandboxed execution of untrusted code.**
